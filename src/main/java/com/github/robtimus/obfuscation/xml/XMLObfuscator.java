@@ -396,7 +396,7 @@ public final class XMLObfuscator extends Obfuscator {
 
         // default settings
         private CaseSensitivity defaultCaseSensitivity;
-        private Set<ContentType> defaultContentTypes;
+        private final Set<ContentType> defaultContentTypes;
         private ObfuscationMode forNestedElementsByDefault;
 
         // calculated settings
