@@ -45,6 +45,8 @@ interface Source {
 
     void truncate();
 
+    // This class is not part of the Source contract but a specific implementation
+    @SuppressWarnings("squid:S9398")
     final class OfCharSequence implements Source {
 
         private final CharSequence s;
@@ -100,6 +102,8 @@ interface Source {
         }
     }
 
+    // This class is not part of the Source contract but a specific implementation
+    @SuppressWarnings("squid:S9398")
     final class OfReader implements Source, Appendable {
 
         static final String LOGGER_NAME = "com.github.robtimus.obfuscation.xml"; //$NON-NLS-1$
