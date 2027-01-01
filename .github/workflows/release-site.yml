@@ -34,8 +34,8 @@ jobs:
       - name: Build site
         run: |
           mvn package site --file pom.xml -B --no-transfer-progress -DskipTests
-          for i in `grep '<module>.*</module>' pom.xml`; do
-              module=`echo $i | sed 's~<module>\(.*\)</module>~\1~g'`
+          for i in $(grep '<module>.*</module>' pom.xml); do
+              module=$(echo $i | sed 's~<module>\(.*\)</module>~\1~g')
               echo "Moving site for module $module to target/site"
               mv $module/target/site target/site/$module
           done
